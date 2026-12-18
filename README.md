@@ -1,4 +1,4 @@
-# GA4 Audit: Google Merchandise Store (demo account)
+# GA4 Audit: Google Merchandise Store 
 
 A learning project that analyzes the public Google Analytics 4 demo account (Google Merchandise Store). It is not client work. Every number comes from a Google Sheet tab, stored in two workbooks in the `data/` folder (one for Parts 1 to 3, one for Parts 4 to 6). Each table names its source tab.
 
